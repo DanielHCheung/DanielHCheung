@@ -4,6 +4,7 @@
 [![Status](https://img.shields.io/badge/Status-Actively%20Seeking%20Full--Time%20Roles-blue?style=for-the-badge)](mailto:danielhcheung@outlook.com)
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com) -->
 
+aka: Daniel Zhang / Hengrui Zhang / ... (Cheung is the Cantonese last name of Zhang)
 🎓 **MS in Data Science @ Stony Brook University**  
 📊 **Data Analyst & Applied Statistician** | Pragmatic Problem Solver  
 💡 Bridging statistical rigor, business intelligence, and AI-assisted workflows across **Banking & FinTech**, **Global Logistics & Postal Networks**, and enterprise IT infrastructure.
